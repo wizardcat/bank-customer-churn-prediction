@@ -1,0 +1,28 @@
+cat << 'EOF' > .gitignore
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Jupyter & Data Science
+.ipynb_checkpoints/
+*.csv
+*.parquet
+
+# Editors
+.vscode/
+.idea/
+EOF
