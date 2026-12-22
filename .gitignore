@@ -26,3 +26,7 @@ env/
 .vscode/
 .idea/
 EOF
+
+.roo
+.roomodes
+agents.md
